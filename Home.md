@@ -46,9 +46,9 @@ Inplace.my(frontEnd)에서
 장소 정보를 조회 -> 100 Thread, 반복 주기 0.5초, Loop 횟수 100회
 를 동시에 진행합니다.
 ![스크린샷 2024-11-08 210140](https://github.com/user-attachments/assets/ab7ff663-44de-466a-9010-3d97b4acdbfb)
+![스크린샷 2024-11-08 210128](https://github.com/user-attachments/assets/cd143aec-fc1f-4f23-a1da-ca6110a25713)
 
-![스크린샷 2024-11(https://github.com/user-attachments/assets/1ebccfd5-40ed-4dc7-a139e3a3ed0ee363)
-#### 외부 api (kakao api)
+#### 외부 api
 - webClient를 block()으로 설정하여 request 전달 전과 response를 받은 후, 시간을 측정해보았습니다.
 - 평균 0.5초가 걸리는 것으로 확인하여, mockServer에 요청을 보내면 로직이 0.5초 정도 걸리도록 설정하여 외부 api를 호출하는 것과 유사하게 테스트를 진행하였습니다.
 #### 결과
